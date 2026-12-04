@@ -1,6 +1,6 @@
 # DSH 插件分类总表（来源：awesome-dsh-plugin README.zh.md，含热度）
 
-> 共收录 **14581** 个插件，分为 **23** 个类别；热度（⭐ Stars / 🍴 Forks）取自 GitHub，更新于 2026-12-03。
+> 共收录 **14585** 个插件，分为 **23** 个类别；热度（⭐ Stars / 🍴 Forks）取自 GitHub，更新于 2026-12-04。
 
 ## 分类概览
 
@@ -8,7 +8,7 @@
 | --- | ---: |
 | 🧭 AGI 架构探索 | 114 |
 | 🎨 UI 增强 | 2891 |
-| 💰 用量与计费 | 765 |
+| 💰 用量与计费 | 766 |
 | 🎭 主题与外观 | 515 |
 | 🔌 模型与账号接入 | 731 |
 | 🆔 身份与通信 | 175 |
@@ -18,14 +18,14 @@
 | 🐧 WSL 与 Windows 互操作 | 90 |
 | 🌐 浏览器与网页 | 281 |
 | 🖼️ 视觉与多模态 | 249 |
-| 🎙️ 语音与音频 | 211 |
+| 🎙️ 语音与音频 | 212 |
 | 📄 文档与渲染 | 308 |
-| 🧩 技能包 | 524 |
+| 🧩 技能包 | 525 |
 | 🔁 工作流与自动化 | 922 |
 | 🔀 Git 与代码评审 | 224 |
 | 🔔 通知与集成 | 473 |
 | 🧑‍💻 开发与运行时 | 782 |
-| 🔒 安全与权限 | 365 |
+| 🔒 安全与权限 | 366 |
 | 📱 远程与移动端 | 404 |
 | 🛒 插件市场与管理 | 165 |
 | 🎮 娱乐 | 489 |
@@ -3277,6 +3277,7 @@
 | 💰 用量与计费 | `FriendG3154/dsh-tokenplan-quota` | — | — | 侧栏卡片与设置页实时显示千问 Token Plan 个人版额度：剩余 Credits、月度已用百分比、档位标签、重置倒计时与夜间折扣倒计时，经本机官方 qianwen CLI 读取真实数据；CLI 未安装时回退本地估算。 | <https://github.com/FriendG3154/dsh-tokenplan-quota> |
 | 💰 用量与计费 | `fufuf-c/dsh-token` | — | — | DSH 本地 Token 用量与成本统计仪表盘：四段 Token 构成（未命中/缓存命中/缓存写入/输出）、按未命中与命中的价差估算缓存省钱、会话下钻（上下文增长曲线与异常激增标记）、全局筛选可分享 URL、月度预算环形进度与月底外推、日/月聚合快路径查询（O(天数)）+ 增量扫描。 | <https://github.com/fufuf-c/dsh-token> |
 | 💰 用量与计费 | `fujingzhai/youxia-dsh-plugins#dsh-session-fee` | — | — | 在输入框下方的统计条显示当前会话按刊例 token 价折算的等值费用：未缓存输入、缓存读取与写入、输出（含推理）分别计价；换模型分段相加、各币种不换算；子代理费用计入总数。点击费用项可展开主会话与各子代理的明细。 | <https://github.com/fujingzhai/youxia-dsh-plugins/tree/main/dsh-session-fee> |
+| 💰 用量与计费 | `FukeWang/dsh-context-squeeze` | — | — | 把较旧的对话轮次压缩成结构化摘要，并允许 Agent 按需展开原始日志。 | <https://github.com/FukeWang/dsh-context-squeeze> |
 | 💰 用量与计费 | `fuqiancheng/dsh-commandcode-quota` | — | — | Command Code 余额与额度面板：在输入框下方显示可用余额，以及 5 小时、每周、每月三个额度窗口。 | <https://github.com/fuqiancheng/dsh-commandcode-quota> |
 | 💰 用量与计费 | `fvvef121-cell/dsh-aliyun-coupon` | — | — | 在侧栏页脚显示阿里云代金券的剩余余额、已用额度与到期时间，数据来自只读 BSS OpenAPI。 | <https://github.com/fvvef121-cell/dsh-aliyun-coupon> |
 | 💰 用量与计费 | `fzqfzqfzq/dsh-checkin-hub` | — | — | 侧边栏签到中心，聚合 WorkBuddy、Trae、Qoder 三个连接插件：一键或按平台为号池内每个账号签到，逐条展示积分余额、今日签到状态与到期时间，可展开积分包明细，支持添加/移除账号（WorkBuddy 走 OAuth、Qoder 粘贴 PAT），并可一键把已登录但未入池的账号加入号池。插件自身不保存凭证、不直接访问平台 API。 | <https://github.com/fzqfzqfzq/dsh-checkin-hub> |
@@ -9845,6 +9846,7 @@
 | 🎙️ 语音与音频 | `flashyiyi/dsh-voice-announcer` | — | — | 对话结束语音播报（会话名、轮数、结果），回复生成时实时逐句朗读；内置 edge-tts，零第三方依赖。 | <https://github.com/flashyiyi/dsh-voice-announcer> |
 | 🎙️ 语音与音频 | `FlyingCharon/dsh-hear` | — | — | 给纯文本 agent 一副耳朵：本地音频模型先说讲了什么、怎么说，再用基频、能量、停顿去核对；可选 QQ 语音监听。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。 | <https://github.com/FlyingCharon/dsh-hear> |
 | 🎙️ 语音与音频 | `flyinghouse-ma/dsha-tts-bridge` | — | — | 宿主侧语音桥：用 Edge TTS 协议合成语音并以 MP3 同源提供，解决容器无声卡、WebView 念不出中文的问题。 | <https://github.com/flyinghouse-ma/dsha-tts-bridge> |
+| 🎙️ 语音与音频 | `FormaMindPro/dsh-vibeforma` | — | — | 通过 Windows 上的 VibeForma 应用，为对话提供语音听写与本地语音转文字，并提供 Agent 工具转写音视频文件、将字幕保存在原文件旁。 | <https://github.com/FormaMindPro/dsh-vibeforma> |
 | 🎙️ 语音与音频 | `Frey-Good/dsh-readaloud` | — | — | 把每条回答念出来：最新一条回复下面有 🔊 按钮，另有 ⌃ 箭头随时够到；默认 Edge 神经音色，也可选 DeepSeek 官方 TTS、离线 sherpa-onnx Kokoro、macOS say、Windows SAPI 或任意 OpenAI 兼容接口。自动跳过代码块与表格，长回答按句连播，语速 0.5×–2.5×；设置面板里还能直接开一个新会话去改插件。默认引擎无需额外安装（需要联网）。 | <https://github.com/Frey-Good/dsh-readaloud> |
 | 🎙️ 语音与音频 | `FuzzySoul/dsh-chatvoice` | 2 | 0 | Web UI 免费语音闭环：浏览器语音识别输入（实时中间结果上屏）+ 助手回复朗读与自动朗读，零配置、免 API key。 | <https://github.com/FuzzySoul/dsh-chatvoice> |
 | 🎙️ 语音与音频 | `FYZB2020/dsh-voice-doubao` | — | — | 给 DeepSeek Harness 的语音输入加入两个豆包云端识别器，可选再用大模型把口语顺成通顺的书面句子。 | <https://github.com/FYZB2020/dsh-voice-doubao> |
@@ -10596,6 +10598,7 @@
 | 🧩 技能包 | `montersy123/dsh-skill-market` | — | — | 浏览、搜索并安装公开的 SkillHub 技能库,启用、停用、更新或卸载都不必离开 Harness。分类按钮带该分类的上游总数;详情抽屉提供文件树、版本历史、权限、第三方安全扫描结论与上游指标等页签。装好的技能会作为一个普通本地技能写入 harness 的技能根目录,而「停用」是把它的目录移出该根目录,不是打标记。 | <https://github.com/montersy123/dsh-skill-market> |
 | 🧩 技能包 | `morehao/dsh-skills-console` | — | — | 汇总共享技能目录里的技能并标注来源与版本，可从 GitHub 仓库安装与更新，删除时先进保留 7 天的回收站，并控制每个技能对各 Agent 的可见性与模型可调用性。 | <https://github.com/morehao/dsh-skills-console> |
 | 🧩 技能包 | `MoYan1638/love-companion` | — | — | AI 陪伴技能：人设配置（8 种预设 + 自定义）、六类长时记忆、情绪识别与反馈、多轮情感对话及语气后处理。技能本体需放进 Agent 技能目录（~/.dsh/skills/love-companion/SKILL.md）；人设/记忆管线依赖本机 Python 3（仅标准库）。 | <https://github.com/MoYan1638/love-companion> |
+| 🧩 技能包 | `mutucun/dsh-obsidian-skills-sync` | — | — | 从 GitHub 同步官方 Obsidian Agent Skills 到 ~/.agents/skills。 | <https://github.com/mutucun/dsh-obsidian-skills-sync> |
 | 🧩 技能包 | `mwk719/dsh-skill-center` | — | — | DSH Web GUI 的技能中心：侧栏入口把可配置来源目录里的技能铺成卡片，点击卡片查看完整 SKILL.md；卡片上的开关会写入 disable-model-invocation，并同步把该技能注册进或移出模型可用的技能表，让「模型能加载的技能」与开关一致。同时识别 WorkBuddy 专家团目录（带 agents 的 .codebuddy-plugin/plugin.json），以头像、描述、标签、快捷提示与团队成员的形式展示，打开开关即把它的 lead 提示词注册为技能（不写这些文件）。卡片还支持在文件管理器中定位、复制路径，来源目录本身也可在面板里编辑。 | <https://github.com/mwk719/dsh-skill-center> |
 | 🧩 技能包 | `myhylijp/my-dsh-skill-hub` | — | — | 技能面板：一个共享的外部技能池，并按 agent 预设授权技能池技能与本角色系统内置技能。 | <https://github.com/myhylijp/my-dsh-skill-hub> |
 | 🧩 技能包 | `MYSTERY2019/dsh-skills-symlink` | — | — | 按项目分配技能根目录，支持多级分类发现。 | <https://github.com/MYSTERY2019/dsh-skills-symlink> |
@@ -13415,6 +13418,7 @@
 | 🔒 安全与权限 | `luokexiaoguo/dsh-redact-gateway` | — | — | 在模型请求离开本机前，把身份证、手机号、银行卡、邮箱、地址、客户名与密钥替换成编号占位符，响应回来自动回填；映射表加密存本机，每次替换写入带哈希链的审计日志，可导出 CSV。 | <https://github.com/luokexiaoguo/dsh-redact-gateway> |
 | 🔒 安全与权限 | `lvxianchao/dsh-web-guard` | — | — | 给 DSH Web UI 加密码登录，同时修掉反向代理导致的 403，带可吊销会话、管理页和零依赖。 | <https://github.com/lvxianchao/dsh-web-guard> |
 | 🔒 安全与权限 | `LWLAymh/dsh-edit-guardian` | — | — | 文件修改 diff 栏与保留/撤销汇总，以及对 bash/pwsh 危险命令的审批与标红。 | <https://github.com/LWLAymh/dsh-edit-guardian> |
+| 🔒 安全与权限 | `maburykh-gif/dsh-plugins#incognito-mode` | — | — | 在输入框工具栏加入「无痕模式」开关。开启后，新会话的日志与投影检查点仅保存在进程内存中，不写入 DSH 主目录，会话 ID 不会进入工作区索引，同时拒绝附件，退出 DSH 后不留本地痕迹。 | <https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/incognito-mode> |
 | 🔒 安全与权限 | `maburykh-gif/dsh-plugins#pii-guard` | — | — | 在 undici 传输层对发往模型的请求做可逆脱敏：把俄罗斯个人数据（СНИЛС、ИНН、ОГРН/ОГРНИП、КПП、БИК、银行账号、俄罗斯护照、ОМС 保单、银行卡、+7 电话、邮箱、地址、姓名）与密钥类数据（API key、JWT、PEM、密码）替换为稳定占位符，并在 SSE/JSON 响应中还原原值，因此服务商只看到占位符，而智能体、工具与会话日志保留真实值。默认 fail-closed，审计日志不写原值，支持 enforce/audit/off 模式、按类别开关、自定义词典与白名单。 | <https://github.com/maburykh-gif/dsh-plugins/tree/main/packages/pii-guard> |
 | 🔒 安全与权限 | `MaRi23333/dsh-second-look` | — | — | 为 DeepSeek Harness 提供按会话切换的日常与加强审查，日常审查按规则放行常规操作，并在覆盖整个文件等变更前交给独立模型审核。从 0.1.6 起，设置和审查记录接口只接受经 DSH 认证的所有者访问。旧版本用户请升级。 | <https://github.com/MaRi23333/dsh-second-look> |
 | 🔒 安全与权限 | `Martlet-Tech/dsh-approval-explain` | — | — | 在审批卡片上加一个「解释」按钮：一次模型调用返回固定三行解读——做什么、读写改了什么、是否安全（风险等级加一句理由）。同时补上 `write`/`edit` 类调用详情区留白的问题——官方渲染器只读 `command` 字段，那两类调用没有该字段。 | <https://github.com/Martlet-Tech/dsh-approval-explain> |
